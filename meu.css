@@ -1,0 +1,16 @@
+footer {
+    color: violet;
+}
+
+h2 {
+    color: darkblue;
+}
+body {
+    background-color: grey;
+}
+.titulo {
+font-family: Arial, Helvetica, sans-serif;
+background-color: lightblue;
+margin: auto;
+padding: 10px;
+border: 100%;}
